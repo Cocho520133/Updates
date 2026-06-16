@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "released": "2025-06-15",
+  "notes": "Versión inicial — email marketing con IA, bot de respuesta, 4 idiomas",
+  "urgent": false,
+  "download_url": "https://c8mailbotpro.lemonsqueezy.com/downloads",
+  "changelog": [
+    "Lanzamiento oficial de C8 MailBot Pro v1.0.0",
+    "Bot de respuesta automática con Claude Haiku",
+    "Generación de campañas con Claude Sonnet",
+    "Importación de contactos XLS/CSV",
+    "Soporte para 20 empresas/workspaces",
+    "4 idiomas: Español, Inglés, Portugués, Francés",
+    "Sistema de licencias LemonSqueezy"
+  ]
+}
